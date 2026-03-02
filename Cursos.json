@@ -1,0 +1,52 @@
+[
+    {
+        "Nombre": "TIC",
+        "Categoria" : "Tecnología e informacion",
+        "Nivel" : "Tecnologo",
+        "Precio" : 3000000, 
+        "Duracion" : "5 Semestres",
+        "Instructor": {
+            "Nombre": "Fernando",
+            "Apellido":"Rosales"
+        }
+            
+    },
+
+    {
+        "Nombre": "Cocina",
+        "Categoria": "Culinaria",
+        "Nivel": "Tecnico",
+        "Precio": 10000,
+        "Duracion": "2 Semesntres",
+        "Instructor": {
+            "Nombre": "Pedro", 
+            "Apellido": "Delgado"
+        }
+    },
+
+    {
+        "Nombre": "Barismo",
+        "Categoria" :"Culinaria",
+        "Nivel" :"Tecnico",
+        "Precio":10000,
+        "Duracion":"2 Semesntres",
+        "Instructor": {
+            "Nombre": "Estefanny",
+            "Apellido": "Delgado"
+        }
+    },
+
+    {
+        "Nombre": "ADSO",
+        "Categoria": "Tecnología e informacion",
+        "Nivel" : "Tecnologo",
+        "Precio": 300000,
+        "Duracion": "5 Semestres",
+        "Instructor": {
+            "Nombre": "Cristian",
+            "Apellido": "Gomez"
+        }
+    }
+
+
+]

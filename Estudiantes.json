@@ -1,0 +1,67 @@
+
+
+[ 
+    {
+        "Document": 16245224,
+        "Nombre": "Ana",
+        "Edad": 23,
+        "Sexo": "Femenino",
+        "Direccion": {
+            "Departamento": "Cauca",
+            "Ciudad": "Silvia",
+            "Barrio": "El mortero"
+        },
+        "Codigo": 42310     ,
+        "Cursos": ["ADSO",  "TIC"]
+    },
+
+    {
+        "Document": 328971,
+        "Nombre": "Camilo",
+        "Edad": 28,
+        "Sexo": "Masculino",
+        "Direccion": {
+            "Departamento": "Nariño",
+            "Ciudad": "Pasto",
+            "Barrio": "La minga"
+        },
+        "Codigo":   42610,
+        "Cursos": ["Cocina", "Barismo"]
+    },
+
+    {
+        "Document": 58929347,
+        "Nombre": "Maria",
+        "Edad": 23,
+        "Sexo": "Femenino",
+        "Direccion": {
+            "Departamento": "Cauca",
+            "Ciudad": "Silvia",
+            "Barrio": "El mortero"
+        },
+        "Codigo": 42310,
+        "Cursos": ["ADSO", "TIC"]
+    },
+
+{
+        "Document": 20937408,
+        "Nombre": "Juan",
+        "Edad": 28,
+        "Sexo": "Masculino",
+        "Direccion": {
+            "Departamento": "Nariño",
+            "Ciudad": "Pasto",
+            "Barrio": "La minga"
+        },
+        "Codigo": 42610 ,
+        "Cursos": ["Cocina", "Barismo"]
+}
+
+
+
+
+]
+
+
+
+

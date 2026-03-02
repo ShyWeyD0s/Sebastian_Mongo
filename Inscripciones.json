@@ -1,0 +1,47 @@
+[
+    {
+        "Document": 16245224,
+        "Curso": ["ADSO", "TIC"],
+        "FechaInscripcion": "22/03/2019",
+        "Estado" : "Finalizado",
+        "Pago" : {
+            "Valor Total":6000000,
+            "Pagado": 120000
+        }
+    },
+
+    {
+        "Document": 328971,
+        "Curso": ["Cocina", "Barismo"],
+        "FechaInscripcion": "22/03/2025",
+        "Estado" : "Activo",
+        "Pago" : {
+            "Valor Total":3000000,
+            "Pagado": 1500000
+        }
+    },
+
+    {
+        "Document": 58929347,
+        "Curso": ["ADSO", "TIC"],
+        "FechaInscripcion": "22/03/2025",
+        "Estado" : "Activo",
+        "Pago" : {
+            "Valor Total":6000000,
+            "Pagado": 6000000
+        }
+    },
+
+    {
+        "Document": 20937408,
+        "Curso": ["Cocina", "Barismo"],
+        "FechaInscripcion": "22/03/2025",
+        "Estado" : "Activo",
+        "Pago" : {
+            "Valor Total":3000000,
+            "Pagado": 2900000
+        }
+    }
+
+
+]
